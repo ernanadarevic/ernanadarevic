@@ -1,5 +1,5 @@
 # Erna Nadarevic
-Cybersecurity graduate from Utica University (Cyber Operations).
+Recent Cybersecurity graduate from Utica University with a specialization in Cyber Operations.
 Seeking an entry-level security or IT role.
 
 ## Projects
