@@ -8,3 +8,4 @@ Seeking an entry-level security or IT role.
 - [Nmap Scanning](https://github.com/ernanadarevic/nmap-scanning-lab)
 - [Wireless Frame Analysis](https://github.com/ernanadarevic/wireless-analysis-lab)
 - [Command-Line Networking Tools](https://github.com/ernanadarevic/networking-labs)
+- [Capstone: Microsoft 365 Business Email Compromise](https://github.com/ernanadarevic/bec-capstone)
